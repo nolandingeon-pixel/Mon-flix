@@ -1,21 +1,18 @@
 {
-    "xmr_wallet_address": "855E6dcNZYnJtEwpbbzs5HUXo18JVcCxNcWFmex3U9dJ8cF1VLQQcab5fYFZCKJaaqFendpZuK2fp4LgZzwPc6ejDJwMqro",
-    "p2pool_host": "pool.supportxmr.com",
-    "p2pool_port": 3333,
-    "xmrig_path": "C:\\Users\\nolan\\Downloads\\xmrig-6.26.0-windows-x64\\xmrig-6.26.0\\minageanglais\\xmrig.exe",
-    "xmrig_api_port": 16000,
-    "gpu_enabled": false,
-    "gpu_miner_path": "C:\\Users\\nolan\\Downloads\\xmrig-6.26.0-windows-x64\\xmrig-6.26.0\\minageanglais\\NBMiner_42.3_Win\\NBMiner_Win\\nbminer.exe",
-    "gpu_pool_url": "stratum+tcp://rvn.pool2mining.com:3016",
-    "gpu_wallet_address": "",
-    "gpu_algo": "kawpow",
-    "gpu_api_port": 22333,
-    "temp_limit_celsius": 70,
-    "gpu_temp_limit_celsius": 85,
-    "temp_check_interval": 5,
-    "temp_action": "pause",
-    "ollama_url": "http://localhost:11434",
-    "ollama_model": "llama3",
-    "coingecko_url": "https://api.coingecko.com/api/v3",
-    "price_refresh_seconds": 60
+  "videos": [
+    {
+      "titre": "Épisode 1",
+      "categorie": "Anime",
+      "duree": "24 min",
+      "poster": "https://via.placeholder.com/300x450/1E1E1E/FFFFFF?text=Episode+1",
+      "drive_id": "1u0HCddVitEmoRaJiH5AzGOF7xRQc2Ic6"
+    },
+    {
+      "titre": "Épisode 2",
+      "categorie": "Anime",
+      "duree": "24 min",
+      "poster": "https://via.placeholder.com/300x450/1E1E1E/FFFFFF?text=Episode+2",
+      "drive_id": "1yH4FRDV7D5jR6u4tQMCDKEi-DJDgTVzz"
+    }
+  ]
 }
