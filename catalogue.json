@@ -1,19 +1,20 @@
 {
-  "serie": "Solo Leveling",
   "videos": [
     {
-      "titre": "Épisode 1",
+      "titre": "Solo Leveling - Épisode 1",
       "categorie": "Anime",
       "duree": "24 min",
-      "poster": "",
-      "drive_id": "1u0HCddVitEmoRaJiH5AzGOF7xRQc2Ic6"
+      "poster": "https://cdn.myanimelist.net/images/anime/1801/142390l.jpg",
+      "drive_id": "1u0HCddVitEmoRaJiH5AzGOF7xRQc2Ic6",
+      "serie": "Solo Leveling"
     },
     {
-      "titre": "Épisode 2",
+      "titre": "Solo Leveling - Épisode 2",
       "categorie": "Anime",
       "duree": "24 min",
-      "poster": "",
-      "drive_id": "1yH4FRDV7D5jR6u4tQMCDKEi-DJDgTVzz"
+      "poster": "https://cdn.myanimelist.net/images/anime/1801/142390l.jpg",
+      "drive_id": "1yH4FRDV7D5jR6u4tQMCDKEi-DJDgTVzz",
+      "serie": "Solo Leveling"
     }
   ]
 }
