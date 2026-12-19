@@ -1,17 +1,18 @@
 {
+  "serie": "Solo Leveling",
   "videos": [
     {
       "titre": "Épisode 1",
       "categorie": "Anime",
       "duree": "24 min",
-      "poster": "https://via.placeholder.com/300x450/1E1E1E/FFFFFF?text=Episode+1",
+      "poster": "",
       "drive_id": "1u0HCddVitEmoRaJiH5AzGOF7xRQc2Ic6"
     },
     {
       "titre": "Épisode 2",
       "categorie": "Anime",
       "duree": "24 min",
-      "poster": "https://via.placeholder.com/300x450/1E1E1E/FFFFFF?text=Episode+2",
+      "poster": "",
       "drive_id": "1yH4FRDV7D5jR6u4tQMCDKEi-DJDgTVzz"
     }
   ]
